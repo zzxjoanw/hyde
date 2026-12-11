@@ -1,6 +1,7 @@
 # Dependencies
 markdown:         redcarpet
 highlighter:      pygments
+theme:            Hyde
 
 # Permalinks
 permalink:        pretty
