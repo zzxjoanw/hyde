@@ -11,7 +11,7 @@ title: Article Index
   The ABCs of How We Learn - A Readthru
   <ul>
     {% for post in site.categories.abc %}
-      <li><a href="{{post.url}}">{{post.title}}</a></li>
+      <li><a href="{{ post.url }}">{{ post.title }}</a></li>
     {% endfor %}
   </ul>
 </p>
